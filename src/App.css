@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background: linear-gradient(180deg, #ffeef5 0%, #ffc1d9 100%);
+  color: #333;
+}
+
+section {
+  padding: 120px 10%;
+}

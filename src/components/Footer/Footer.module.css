@@ -1,0 +1,23 @@
+.footer {
+  background: linear-gradient(45deg, #d63384, #c2185b);
+  color: white;
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.social {
+  margin: 25px 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 1.5rem;
+}
+
+.social a {
+  color: white;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  transform: scale(1.2);
+}
